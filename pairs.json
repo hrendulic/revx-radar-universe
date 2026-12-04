@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "region": "EEA",
-  "updated_at": "2026-12-03T02:22:08Z",
+  "updated_at": "2026-12-04T04:19:57Z",
   "source": {
     "pairs": "https://revx.revolut.com/api/1.0/public/configuration/pairs?region=EEA",
     "currencies": "https://revx.revolut.com/api/1.0/public/configuration/currencies?region=EEA"
   },
-  "pair_count": 403,
-  "active_pair_count": 403,
-  "asset_count": 319,
+  "pair_count": 402,
+  "active_pair_count": 402,
+  "asset_count": 318,
   "assets": [
     "0G",
     "1INCH",
@@ -294,7 +294,6 @@
     "TRAC",
     "TRB",
     "TREE",
-    "TRU",
     "TRUMP",
     "TRX",
     "TURBO",
@@ -685,7 +684,6 @@
     "TRAC/USD",
     "TRB/USD",
     "TREE/USD",
-    "TRU/USD",
     "TRUMP/EUR",
     "TRUMP/USD",
     "TRUMP/USDC",
@@ -2506,11 +2504,6 @@
       "quote": "USD",
       "status": "active"
     },
-    "TRU/USD": {
-      "base": "TRU",
-      "quote": "USD",
-      "status": "active"
-    },
     "TRUMP/EUR": {
       "base": "TRUMP",
       "quote": "EUR",
@@ -2752,5 +2745,5 @@
       "status": "active"
     }
   },
-  "content_sha256": "0bcb8c5448fcf8ebd1105ec08d0c11490422e3eb55e86df4121600b12c3d7fca"
+  "content_sha256": "6f8dc41f8a38b93e1cab333d83954f455fbdd731ad2761e7ba25b40559147a86"
 }
